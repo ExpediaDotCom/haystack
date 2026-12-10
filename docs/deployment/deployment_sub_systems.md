@@ -59,7 +59,7 @@ All the Haystack components are released as Docker images on the Docker Hub:-
  By default, we install addons for monitoring with ([heapster](https://github.com/kubernetes/heapster)), logging with the ([Kubernetes ElasticSearch add-on](https://github.com/kubernetes/kubernetes/tree/master/cluster/addons/fluentd-elasticsearch)), and a reverse proxy called [Traefik](https://github.com/containous/traefik).
  The reverse proxy helps us to bind an external load balancer (ELB on AWS) to just one nodePort assigned to Traefik. All other components like haystack-ui, Grafana and Kibana can be mounted within Traefik.
  
- Please note that a UI component can be mounted on Traefik with [Host](https://docs.traefik.io/basics/) rules, where you need to provide a different CNAME for each UI component.
+ Please note that a UI component can be mounted on Traefik with [Host](https://doc.traefik.io/traefik/v1.7/basics/) rules, where you need to provide a different CNAME for each UI component.
  However you can avoid Traefik completely and deploy UI components as a service in Kubernetes with 'LoadBalancer' or 'NodePort' type
  
  #### How to access Grafana and the Traefik dashboard locally
